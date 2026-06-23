@@ -1,0 +1,15 @@
+---
+slug: "wealthville"
+date: "2026-05-29"
+title: "WealthVille"
+logline: "Non-custodial automated yield optimizer on Solana — keeper bots auto-compound LP rewards so you earn more without lifting a finger."
+cta: "https://wealthville.net/opportunities"
+logo: /img/wealthville.svg
+category: defi, yield, app
+status: live
+website: https://wealthville.net/
+twitter: https://twitter.com/wealthville_net
+telegram: https://t.me/wealthville_signals
+---
+
+WealthVille is a non-custodial, automated yield optimizer built natively on Solana. Keeper bots continuously harvest, swap, and compound LP rewards across Orca Whirlpools, Raydium AMM, CLMM, and CPMM — users deposit once and earn optimized, auto-compounded yield without manual harvesting or gas management. Features AI-powered pool discovery that identifies high-yield opportunities across Solana's DeFi ecosystem and Telegram signals for real-time yield and trade alerts.
